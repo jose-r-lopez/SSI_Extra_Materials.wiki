@@ -1,14 +1,12 @@
-# Extra materials from the Laboratory classes 
-
-## Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures
+# Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures
 
 - **SSI Infraestructure Automation Materials** by *me* (https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/README.md)
 
-## Lab 01. System setup
+# Lab 01. System setup
 
 - **Virustotal: file and URL malware analysis** (https://www.virustotal.com/gui/home/upload)
 
-## Lab 02. Information Discovery and OSINT
+# Lab 02. Information Discovery and OSINT
 
 - **awesome-shodan-queries: A collection of interesting, funny, and depressing search queries to plug into shodan.io** by *jakejarvis* (https://github.com/jakejarvis/awesome-shodan-queries)
 - **Censys:**
@@ -19,12 +17,12 @@
 - **OSINT Tips** by *blaCCkHatHacEEkr* (https://github.com/blaCCkHatHacEEkr/OSINT_TIPS)
 - **SpoofThatMail: Bash script to check if a domain or list of domains can be spoofed based in DMARC records** by *v4d1* (https://github.com/v4d1/SpoofThatMail)
 
-## Lab 03-04. Cryptography Applications 
+# Lab 03-04. Cryptography Applications 
 
 - **CyberChef: The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis.** by *gchq* (https://gchq.github.io/CyberChef/)
 
 
-## Lab 05. Operating System Security (non-automatable)
+# Lab 05. Operating System Security (non-automatable)
 
 - **CIS Benchmarks PDF Downloads** (free registration required for downloading) by *Center for Internet Security* (https://www.cisecurity.org/cis-benchmarks/)
 - **CIS Crítical Security Controls** by *Center for Internet Security* (https://www.cisecurity.org/controls/)
@@ -33,13 +31,13 @@
 - **journalctl; analizar logs del sistema en Linux** by *el-brujo* (https://blog.elhacker.net/2021/04/journalctl-analizar-logs-del-sistema-en-linux.html?m=1&s=09)
 - **Security Technical Implementation Guides (STIGs)** by *DoD (USA)* (https://public.cyber.mil/stigs/)
 
-## Lab 06. Automatable Linux Operating System. Security policies
+# Lab 06. Automatable Linux Operating System. Security policies
 
-### Múltiple OS
+## Múltiple OS
 
 - **OVAL Content Creation Tutorial** by *OVAL project* (https://ovalproject.github.io/getting-started/tutorial/)
 
-### Linux
+## Linux
 
 - **Debian 9 CIS Hardening Ansible Role** by *Florian Utz* (https://github.com/florianutz/Debian9-CIS)
 - **Docker CE Engine CIS hardening Ansible Role** by *Florian Utz* (https://github.com/florianutz/DockerCE-CIS)
@@ -48,50 +46,50 @@
 - **Ubuntu 18.04 CIS Hardening Ansible Role** by *Florian Utz* (https://github.com/florianutz/Ubuntu1804-CIS)
 - **Ubuntu 20.04 CIS Hardening Ansible Role** by *Florian Utz* (https://github.com/florianutz/ubuntu2004_cis)
 
-### Windows
+## Windows
 
 - **CLARA: Manual de Uso para cumplimiento ENS** by *CCN-CERT* (https://www.google.com/url?q=https://www.ccn-cert.cni.es/publico/herramientas/clara_ENS/Manual_de_uso_Clara_cumplimiento_ENS_v1.3.pdf&sa=U&ved=2ahUKEwi_6ZrnxqL1AhUCtRoKHV16C0UQFnoECAoQAg&usg=AOvVaw25kG8_Qd2wHwAUTLXA8HpF)
 
 
-## Lab 07. Network Security
+# Lab 07. Network Security
 
 - **How To Use fwknop to Enable Single Packet Authentication on Ubuntu** by *Justin Ellingwood* (https://www.digitalocean.com/community/tutorials/how-to-use-fwknop-to-enable-single-packet-authentication-on-ubuntu-12-04)
 - **Visualizando los registros de Suricata en Grafana o Kibana** by *Héctor Herrero* (https://www.bujarra.com/visualizando-los-registros-de-suricata-en-grafana-o-kibana/)
 
 
-## Lab 08-09. Network Enumeration
+# Lab 08-09. Network Enumeration
 
 - **Subdomain Enumeration Guide** by *sidxparab* (https://sidxparab.gitbook.io/subdomain-enumeration-guide/)
 
 
-## Lab 10. Defending a web application
+# Lab 10. Defending a web application
 
 - **Bug Bounty Reference** by *Vanshal* (https://github.com/Vanshal/Bug-Hunting)
 
 
-## Lab 11. Exploiting
+# Lab 11. Exploiting
 
-### Múltiple OS
+## Múltiple OS
 
 - **Autowasp BurpSuite Extension: A one-stop pen testing checklist and logger tool** by *PortSwigger* (https://github.com/PortSwigger/autowasp)
 - **SMB Enumeration Guide** by *Stefano Lanaro* (https://steflan-security.com/smb-enumeration-guide/)
 
-### Linux
+## Linux
 
-### Windows
+## Windows
 
 
-## Lab 12. Privilege Scalation
+# Lab 12. Privilege Scalation
 
-### General
+## General
 
 - **Pivot Cheat Sheet** by *SANS Offensive Operations* (https://www.sans.org/posters/pivot-cheat-sheet)
 
-### Linux
+## Linux
 
 - **GTFOBins** by *Emilio Pinna* and *Andrea Cardaci* (https://gtfobins.github.io/)
 
-### Windows
+## Windows
 
 - **Active Directory Exploitation Cheat Sheet** by *S1ckB0y1337* (https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet#active-directory-exploitation-cheat-sheet)
 - **LOLBAS** by *LOLBAS Project* (https://lolbas-project.github.io/)
