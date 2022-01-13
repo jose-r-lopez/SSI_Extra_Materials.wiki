@@ -20,7 +20,7 @@ Materials of this repo are classified according to the syllabus of its mother co
 - [Seminar 6. HTTP headers and CSP](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-6-http-headers-and-csp)
 - [Seminar 7. Write-up of a CTF machine](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-7-write-up-of-a-ctf-machine)
 
-##  💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes)
+## 💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes)
 
 - Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures
 - Lab 01. System setup
