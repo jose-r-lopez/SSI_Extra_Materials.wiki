@@ -40,6 +40,6 @@ Materials of this repo are classified according to the syllabus of its mother co
 
 Outside the course syllabus we also have (click to go to the section):
 
-- [The Secure Code Checklist](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/5.-Secure-Coding-Checklist)
-- [Tools and Cheatsheets](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/6.-Tools-and-Cheatsheets)
-- [Training, tutorials, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.-Training,-tutorials,-and-courses)
+- ✅ [The Secure Code Checklist](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/5.-Secure-Coding-Checklist)
+- ⚒️ [Tools and Cheatsheets](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/6.-Tools-and-Cheatsheets)
+- 🗃️ [Training, tutorials, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.-Training,-tutorials,-and-courses)
