@@ -1,6 +1,8 @@
+# Course Topics
+
 Materials of this repo are classified according to the syllabus of its mother course. The topics included in that syllabus are the follwing. You can click on the link to browse directly to each topic:
 
-# 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes)
+## 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes)
 
 - [Topic 1. Introduction](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-1-introduction)
 - [Topic 2. Cryptography applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-2-cryptography-applications)
@@ -10,7 +12,7 @@ Materials of this repo are classified according to the syllabus of its mother co
 - [Topic 6. Application Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-6-application-security)
 - [Topic 7. Introduction to Red Team Techniques. CTFs](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-7-introduction-to-red-team-techniques-ctfs)
 
-# 📋 [Seminar topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes)
+## 📋 [Seminar topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes)
 
 - [Seminar 1. Tools for Investigating on Internet](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-1-tools-for-investigating-on-internet)
 - [Seminar 2. Physical security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-2-physical-security)
@@ -20,7 +22,7 @@ Materials of this repo are classified according to the syllabus of its mother co
 - [Seminar 6. HTTP headers and CSP](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-6-http-headers-and-csp)
 - [Seminar 7. Write-up of a CTF machine](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-Seminar-classes#seminar-7-write-up-of-a-ctf-machine)
 
-# 💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes)
+## 💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes)
 
 - [Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes#lab-00-creating-your-virtual-machine-for-the-course-and-automated-infrastructures)
 - [Lab 01. System setup](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.-Laboratory-classes#lab-01-system-setup)
