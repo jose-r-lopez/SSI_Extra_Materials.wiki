@@ -2,7 +2,7 @@
 
 Materials of this repo are classified according to the syllabus of its mother course. The topics included in that syllabus are the follwing. You can click on the link to browse directly to each topic:
 
-## 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes)
+## 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki#-theory-topics)
 
 - [Topic 1. Introduction](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-1-introduction)
 - [Topic 2. Cryptography applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-2-cryptography-applications)
