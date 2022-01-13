@@ -2,7 +2,7 @@ Materials of this repo are classified according to the syllabus of its mother co
 
 # [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes)
 
-- Topic 1. Introduction
+- [Topic 1. Introduction](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-Theory-classes#topic-1-introduction)
 - Topic 2. Cryptography applications
 - Topic 3. OS Security
 - Topic 4. Security policies and Automated Security
