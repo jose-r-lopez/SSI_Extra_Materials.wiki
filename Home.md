@@ -40,7 +40,7 @@ Materials of this repo are classified according to the syllabus of its mother co
 
 Outside the course syllabus we also have (click to go to the section):
 
-- 📲 [Mobile Device Security] (https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/8.-%F0%9F%93%B2-Mobile-device-security)
+- 📲 [Mobile Device Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/8.-%F0%9F%93%B2-Mobile-device-security)
 - ✅ [The Secure Code Checklist](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/5.-%E2%9C%85-Secure-Coding-Checklist)
 - ⚒️ [Tools and Cheatsheets](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/6.-%E2%9A%92%EF%B8%8F-Tools-and-Cheatsheets)
 - 🗃️ [Training, tutorials, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.--%F0%9F%97%83%EF%B8%8F-Training,-tutorials,-and-courses)
