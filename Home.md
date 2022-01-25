@@ -44,4 +44,4 @@ Outside the course syllabus we also have (click to go to the section):
 - ✅ [The Secure Code Checklist](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/5.-%E2%9C%85-Secure-Coding-Checklist)
 - ⚒️ [Tools and Cheatsheets](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/6.-%E2%9A%92%EF%B8%8F-Tools-and-Cheatsheets)
 - 🗃️ [Training, CTFs, tutorials, certifications, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.--%F0%9F%97%83%EF%B8%8F-Training,-tutorials,-and-courses)
-- 🕹️ [Cybersecurity-related games] (https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
+- 🕹️ [Cybersecurity-related games](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
