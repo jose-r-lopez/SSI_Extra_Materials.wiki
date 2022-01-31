@@ -45,3 +45,4 @@ Outside the course syllabus we also have (click to go to the section):
 - ⚒️ [Tools and Cheatsheets](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/6.-%E2%9A%92%EF%B8%8F-Tools-and-Cheatsheets)
 - 🗃️ [Training, CTFs, tutorials, certifications, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.--%F0%9F%97%83%EF%B8%8F-Training,-tutorials,-and-courses)
 - 🕹️ [Cybersecurity-related games](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
+- 🌥️ [Cloud Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/10.-%F0%9F%8C%A5%EF%B8%8F-Cloud-Security)
