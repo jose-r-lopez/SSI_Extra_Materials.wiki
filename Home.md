@@ -1,6 +1,23 @@
 # Course Topics
 
-Materials of this repo are classified according to the syllabus of its mother course. The topics included in that syllabus are the follwing. You can click on the link to browse directly to each topic:
+Materials of this repo are classified according to the syllabus of my undergraduate course, as it is more general. Courses that use this repo as a complement are:
+
+- "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). The syllabus of this course is the structure of this wiki.
+
+![Isaac Peral logo](https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png)
+
+- "**_Seguridad de Sistemas en la Web_**"
+graduate course (aka "The Red October") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
+
+![Red October logo](https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Ilustracio%C3%ACn_sin_ti%C3%ACtulo~2.png)
+
+- "**_Administración de Servidores Web_**"
+graduate course (aka "F-103 Blas de Lezo") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
+
+![Blas de Lezo logo](https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Blas.png)
+
+
+The topics included in that syllabus are the following. You can click on the link to browse directly to each topic:
 
 ## 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes)
 
