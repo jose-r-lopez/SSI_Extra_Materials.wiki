@@ -1,6 +1,6 @@
 # Course Topics
 
-Materials of this repo are classified according to the syllabus of my undergraduate course, as it is more general. Courses that use this repo as a complement are:
+Materials of this repository are classified according to the syllabus of my undergraduate course, as it is more general. Courses that use this repo as a complement are:
 
 - "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). The syllabus of this course is the structure of this wiki.
 
@@ -63,5 +63,5 @@ Outside the course syllabus we also have (click to go to the section):
 - 🗃️ [Training, CTFs, tutorials, certifications, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.--%F0%9F%97%83%EF%B8%8F-Training,-CTFs,-Tutorials,-Certifications,-and-Courses)
 - 🕹️ [Cybersecurity-related games](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
 - 🌥️ [Cloud Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/10.-%F0%9F%8C%A5%EF%B8%8F-Cloud-Security)
-- 🚑 [Incident Response] (https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/11.-%F0%9F%9A%91-Incident-response)
+- 🚑 [Incident Response](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/11.-%F0%9F%9A%91-Incident-response)
 - 🛰️ [Threat Intelligence](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/12.-%F0%9F%9B%B0%EF%B8%8F-Threat-Intelligence)
