@@ -63,5 +63,5 @@ Outside the course syllabus we also have (click to go to the section):
 - 🗃️ [Training, CTFs, tutorials, certifications, and courses](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/7.--%F0%9F%97%83%EF%B8%8F-Training,-CTFs,-Tutorials,-Certifications,-and-Courses)
 - 🕹️ [Cybersecurity-related games](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
 - 🌥️ [Cloud Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/10.-%F0%9F%8C%A5%EF%B8%8F-Cloud-Security)
-- 🚑 Incident Response
+- 🚑 [Incident Response] (https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/11.-%F0%9F%9A%91-Incident-response)
 - 🛰️ Threat Intelligence 
