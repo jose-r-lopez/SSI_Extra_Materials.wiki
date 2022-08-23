@@ -48,7 +48,7 @@ The topics included in that syllabus are the following. You can click on the lin
 - [Lab 05. Operating System Security (non-automatable)](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-05-operating-system-security-non-automatable)
 - [Lab 06. Automatable Linux Operating System. Security policies](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-06-automatable-linux-operating-system-security-policies)
 - [Lab 07. Network Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-07-network-security)
-- [Lab 08-09. Network / Resource Enumeration](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-08-09-network-enumeration)
+- [Lab 08-09. Network / Resource Enumeration](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#lab-08-09-network--resource-enumeration)
 - [Lab 10. Defending a web application](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-10-defending-a-web-application)
 - [Lab 11. Exploiting](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-11-exploiting)
 - [Lab 12. Privilege Scalation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-12-privilege-scalation)
