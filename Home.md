@@ -4,17 +4,24 @@ Materials of this repository are classified according to the syllabus of my unde
 
 - "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). The syllabus of this course is the structure of this wiki.
 
-![Isaac Peral logo](https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png)
+<p align="center">
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png" />
+</p>
+
 
 - "**_Seguridad de Sistemas en la Web_**"
 graduate course (aka "The Red October") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
 
-![Red October logo](https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Ilustracio%C3%ACn_sin_ti%C3%ACtulo~2.png)
+<p align="center">
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Ilustracio%C3%ACn_sin_ti%C3%ACtulo~2.png" />
+</p>
 
 - "**_Administración de Servidores Web_**"
 graduate course (aka "F-103 Blas de Lezo") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
 
-![Blas de Lezo logo](https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Blas.png)
+<p align="center">
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Blas.png" />
+</p>
 
 
 The topics included in that syllabus are the following. You can click on the link to browse directly to each topic:
