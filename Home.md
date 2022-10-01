@@ -13,7 +13,7 @@ Materials of this repository are classified according to the syllabus of my unde
 graduate course (aka "The Red October") of the _Master on Web Engineering_ (https://ingenieriainformatica.uniovi.es/)
 
 <p align="center">
-  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/Ilustracio%C3%ACn_sin_ti%C3%ACtulo~2.png" />
+  <img width="250px" src="https://github.com/jose-r-lopez/SSI_Extra_Materials/blob/main/Imgs/RedOctober.png" />
 </p>
 
 - "**_Administración de Servidores Web_**"
