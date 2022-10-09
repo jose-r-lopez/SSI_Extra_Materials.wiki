@@ -50,15 +50,15 @@ The topics included in that syllabus are the following. You can click on the lin
 
 - 🏗️ [Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#%EF%B8%8F-lab-00-creating-your-virtual-machine-for-the-course-and-automated-infrastructures)
 - 🛫 [Lab 01. System setup](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#-lab-01-system-setup)
-- [Lab 02. Information Discovery and OSINT](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-02-information-discovery-and-osint)
-- [Lab 03-04. Cryptography Applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-03-04-cryptography-applications)
+- 🛰️ [Lab 02. Information Discovery and OSINT](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#%EF%B8%8F-lab-02-information-discovery-and-osint)
+- 🤫🔐 [Lab 03-04. Cryptography Applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#-lab-03-04-cryptography-applications)
 - [Lab 05. Operating System Security (non-automatable)](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-05-operating-system-security-non-automatable)
 - [Lab 06. Automatable Linux Operating System. Security policies](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-06-automatable-linux-operating-system-security-policies)
 - [Lab 07. Network Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-07-network-security)
 - [Lab 08-09. Network / Resource Enumeration](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#lab-08-09-network--resource-enumeration)
 - [Lab 10. Defending a web application](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-10-defending-a-web-application)
 - [Lab 11. Exploiting](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-11-exploiting)
-- [Lab 12. Privilege Scalation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-12-privilege-scalation)
+- [Lab 12-13. Privilege Scalation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#lab-12-13-privilege-scalation)
 
 # Other topics
 
