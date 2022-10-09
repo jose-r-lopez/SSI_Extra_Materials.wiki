@@ -48,8 +48,8 @@ The topics included in that syllabus are the following. You can click on the lin
 
 ## 💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes)
 
-- [Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-00-creating-your-virtual-machine-for-the-course-and-automated-infrastructures)
-- [Lab 01. System setup](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-01-system-setup)
+- 🏗️ [Lab 00. Creating your Virtual Machine for the Course and Automated Infrastructures](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#%EF%B8%8F-lab-00-creating-your-virtual-machine-for-the-course-and-automated-infrastructures)
+- 🛫 [Lab 01. System setup](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#-lab-01-system-setup)
 - [Lab 02. Information Discovery and OSINT](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-02-information-discovery-and-osint)
 - [Lab 03-04. Cryptography Applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-03-04-cryptography-applications)
 - [Lab 05. Operating System Security (non-automatable)](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--💻-Laboratory-classes#lab-05-operating-system-security-non-automatable)
