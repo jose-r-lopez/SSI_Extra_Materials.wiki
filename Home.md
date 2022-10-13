@@ -38,13 +38,13 @@ The topics included in that syllabus are the following. You can click on the lin
 
 ## 📋 [Seminar topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes)
 
-- [Seminar 1. Tools for Investigating on Internet](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-1-tools-for-investigating-on-internet)
-- [Seminar 2. Physical security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-2-physical-security)
-- [Seminar 3. Automated vulnerability scanning tools](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-3-automated-vulnerability-scanning-tools)
-- [Seminar 4. Introduction to reversing](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-4-introduction-to-reversing)
-- [Seminar 5. Input validation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-5-input-validation)
-- [Seminar 6. HTTP headers and CSP](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-6-http-headers-and-csp)
-- [Seminar 7. Write-up of a CTF machine](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-📋-Seminar-classes#seminar-7-write-up-of-a-ctf-machine)
+- 🔮 [Seminar 1. Tools for Internet Research](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-1-tools-for-internet-investigations)
+- 🏰 [Seminar 2. Physical security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-2-physical-security)
+- 🤖 [Seminar 3. Automated vulnerability scanning tools](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-3-automated-vulnerability-scanning-tools)
+- 🥷 [Seminar 4. Introduction to reversing](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-4-introduction-to-reversing)
+- 🤥 [Seminar 5. Input validation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-5-input-validation)
+- 🧰 [Seminar 6. HTTP headers and CSP](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-6-http-headers-and-csp)
+- 🚩 [Seminar 7. Write-up of a CTF machine](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-7-write-up-of-a-ctf-machine)
 
 ## 💻 [Lab topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes)
 
