@@ -38,7 +38,7 @@ The topics included in that syllabus are the following. You can click on the lin
 
 ## 📋 [Seminar topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes)
 
-- 🔮 [Seminar 1. Tools for Internet Research](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-1-tools-for-internet-investigations)
+- 🔮 [Seminar 1. Tools for Internet Research](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-1-tools-for-internet-research)
 - 🏰 [Seminar 2. Physical security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-2-physical-security)
 - 🤖 [Seminar 3. Automated vulnerability scanning tools](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-3-automated-vulnerability-scanning-tools)
 - 🥷 [Seminar 4. Introduction to reversing](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes#-seminar-4-introduction-to-reversing)
