@@ -28,13 +28,13 @@ The topics included in that syllabus are the following. You can click on the lin
 
 ## 📓 [Theory topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes)
 
-- [Topic 1. Introduction](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-1-introduction)
-- [Topic 2. Cryptography applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-2-cryptography-applications)
-- [Topic 3. OS Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-3-os-security)
-- [Topic 4. Security policies and Automated Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-4-security-policies-and-automated-security)
-- [Topic 5. Network infraestructure security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-5-network-infraestructure-security)
-- [Topic 6. Application Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-6-application-security)
-- [Topic 7. Introduction to Red Team Techniques. CTFs](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-📓-Theory-classes#topic-7-introduction-to-red-team-techniques-ctfs)
+- 🤠 [Topic 1. Introduction](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#-topic-1-introduction)
+- 🔐 [Topic 2. Cryptography applications](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#-topic-2-cryptography-applications)
+- 🖥️ [Topic 3. OS Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#%EF%B8%8F-topic-3-os-security)
+- 📝 [Topic 4. Security policies and Automated Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#-topic-4-security-policies-and-automated-security)
+- 📡 [Topic 5. Network infraestructure security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#-topic-5-network-infraestructure-security)
+- 🛡️ [Topic 6. Application Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#%EF%B8%8F-topic-6-application-security)
+- 💣 [Topic 7. Introduction to Red Team Techniques. CTFs](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/2.-%F0%9F%93%93-Theory-classes#-topic-7-introduction-to-red-team-techniques-ctfs)
 
 ## 📋 [Seminar topics](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/3.-%F0%9F%93%8B-Seminar-classes)
 
