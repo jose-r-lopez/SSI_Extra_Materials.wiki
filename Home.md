@@ -60,7 +60,7 @@ The topics included in that syllabus are the following. You can click on the lin
 - ☢️ [Lab 11. Exploiting](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#%EF%B8%8F-lab-11-exploiting)
 - ☣️ [Lab 12-13. Privilege Scalation](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/4.--%F0%9F%92%BB-Laboratory-classes#%EF%B8%8F-lab-12-13-privilege-scalation)
 
-# Other topics
+# ⁉️ Other topics
 
 Outside the course syllabus we also have (click to go to the section):
 
