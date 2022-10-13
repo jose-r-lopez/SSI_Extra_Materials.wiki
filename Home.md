@@ -1,4 +1,4 @@
-# Course Topics
+# 📚 Course Topics
 
 Materials of this repository are classified according to the syllabus of my undergraduate course, as it is more general. Courses that use this repo as a complement are:
 
