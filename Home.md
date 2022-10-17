@@ -71,4 +71,4 @@ Outside the course syllabus we also have (click to go to the section):
 - 🕹️ [Cybersecurity-related games](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/9.-%F0%9F%95%B9%EF%B8%8F-Cybersecurity-related-games)
 - 🌥️ [Cloud Security](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/10.-%F0%9F%8C%A5%EF%B8%8F-Cloud-Security)
 - 🚑 [Incident Response](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/11.-%F0%9F%9A%91-Incident-response)
-- 🛰️ [Threat Intelligence](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/12.-%F0%9F%9B%B0%EF%B8%8F-Threat-Intelligence)
+- 🛰️ [Threat Intelligence and Hunting](https://github.com/jose-r-lopez/SSI_Extra_Materials/wiki/12.-%F0%9F%9B%B0%EF%B8%8F-Threat-Intelligence-and-Hunting)
