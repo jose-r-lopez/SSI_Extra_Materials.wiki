@@ -2,7 +2,7 @@
 
 Materials of this repository are classified according to the syllabus of my undergraduate course, as it is more general. Courses that use this repo as a complement are:
 
-- "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). The syllabus of this course is the structure of this wiki. **The course is now available for free here!: https://ocw.uniovi.es/course/view.php?id=109**
+- "**_Seguridad de Sistemas Informáticos_**" (aka "S-81 Isaac Peral") of the _Bachelor of Software Engineering_ (https://ingenieriainformatica.uniovi.es/). The syllabus of this course is the structure of this wiki. **The course is now available for free here! (Both Spanish and English): https://ocw.uniovi.es/course/view.php?id=98**
 
 <p align="center">
   <img width="250px" src="https://github.com/jose-r-lopez/SSI_Infraestructure_Automation_Materials/blob/main/Imgs/s81-png.png" />
